@@ -48,6 +48,33 @@
     color: #ccc;
     text-decoration: underline;
   }
+  .qr-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: flex-end; /* Pushes the QR code to the right edge */
+    align-items: flex-end;     /* Pins the QR code to the bottom edge */
+    padding: 15px;             /* Creates a clean gap from bottom and right edges */
+    pointer-events: none;
+  }
+
+  .qr-overlay .qr-code {
+    pointer-events: auto;
+    font-family: "Courier New", Consolas, Monaco, "Lucida Console", monospace;
+    line-height: 1;
+    letter-spacing: 0;
+    font-size: 11px;           /* Smaller 11px font size */
+    color: #000000;
+    background-color: #ffffff;
+    padding: 6px;              /* Smaller white border around the QR code */
+    margin: 0;
+    white-space: pre;
+    font-variant-ligatures: none;
+    -webkit-font-smoothing: none;
+  }
+</style>
+
 </style></head>
 <body>
 	<canvas id="canvas" width="1400" height="600"></canvas>
@@ -63,6 +90,19 @@
 			</tr>
 		</table>
 	</div>
+<div class="qr-overlay"><pre class="qr-code">    UNICODE QR-CODE    
+ ▄▄▄▄▄▄▄    ▄  ▄▄▄▄▄▄▄ 
+ █ ▄▄▄ █ ▄ ▀ ▄ █ ▄▄▄ █ 
+ █ ███ █  ▀█▄▄ █ ███ █ 
+ █▄▄▄▄▄█ ▄ █ ▄ █▄▄▄▄▄█ 
+ ▄▄▄ ▄▄▄▄█▀▄▄▄▄▄   ▄   
+   ▀▀█ ▄▄▀█ ▄▄ ▀▀ ▀▀▀▀ 
+  ▀ ▀██▄▀▄██▀▀ ▀█▀   ▄ 
+ ▄▄▄▄▄▄▄ ██▀▀███▄ ▄▄ ▀ 
+ █ ▄▄▄ █ █▀▀█▀▄▄ ▄▄▀█  
+ █ ███ █ ▄█ ▀▀ ▀█▀██▀▄ 
+ █▄▄▄▄▄█ ██▀█▄▄ █ ▄▀▀█ 
+                       </pre></div>
 <script>
 var canvas = document.getElementById("canvas");
 canvas.width = window.innerWidth;
@@ -222,3 +262,4 @@ function draw() {
 }
 draw();
 </script></body></html>
+
