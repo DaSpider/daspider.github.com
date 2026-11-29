@@ -59,16 +59,19 @@
   }
 
   .qr-overlay .qr-code {
-    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+	white-space: pre;
+    font-family: "Consolas", "Monaco", ui-monospace, SFMono-Regular, Menlo, "Courier New", monospace;
 	line-height: 1; 
-	white-space: pre; /* Prevents unwanted line wrapping */
     letter-spacing: 0;
     font-size: 10px; 
     color: #000000;
     background-color: #ffffff;
     padding: 5px; 
     margin: 0;
+    
     font-variant-ligatures: none;
+    text-size-adjust: none;
+    -webkit-text-size-adjust: none;
     -webkit-font-smoothing: none;
   }
 </style>
@@ -88,19 +91,19 @@
 			</tr>
 		</table>
 	</div>
-<div class="qr-overlay"><pre class="qr-code">    UNICODE QR-CODE    
- ▄▄▄▄▄▄▄    ▄  ▄▄▄▄▄▄▄ 
- █ ▄▄▄ █ ▄ ▀ ▄ █ ▄▄▄ █ 
- █ ███ █  ▀█▄▄ █ ███ █ 
- █▄▄▄▄▄█ ▄ █ ▄ █▄▄▄▄▄█ 
- ▄▄▄ ▄▄▄▄█▀▄▄▄▄▄   ▄   
-   ▀▀█ ▄▄▀█ ▄▄ ▀▀ ▀▀▀▀ 
-  ▀ ▀██▄▀▄██▀▀ ▀█▀   ▄ 
- ▄▄▄▄▄▄▄ ██▀▀███▄ ▄▄ ▀ 
- █ ▄▄▄ █ █▀▀█▀▄▄ ▄▄▀█  
- █ ███ █ ▄█ ▀▀ ▀█▀██▀▄ 
- █▄▄▄▄▄█ ██▀█▄▄ █ ▄▀▀█ 
-                       </pre></div>
+<div class="qr-overlay"><pre class="qr-code">░░░ UNICODE QR-CODE ░░░
+░▄▄▄▄▄▄▄░░░░▄░░▄▄▄▄▄▄▄░
+░█░▄▄▄░█░▄░▀░▄░█░▄▄▄░█░
+░█░███░█░░▀█▄▄░█░███░█░
+░█▄▄▄▄▄█░▄░█░▄░█▄▄▄▄▄█░
+░▄▄▄░▄▄▄▄█▀▄▄▄▄▄░░░▄░░░
+░░░▀▀█░▄▄▀█░▄▄░▀▀░▀▀▀▀░
+░░▀░▀██▄▀▄██▀▀░▀█▀░░░▄░
+░▄▄▄▄▄▄▄░██▀▀███▄░▄▄░▀░
+░█░▄▄▄░█░█▀▀█▀▄▄░▄▄▀█░░
+░█░███░█░▄█░▀▀░▀█▀██▀▄░
+░█▄▄▄▄▄█░██▀█▄▄░█░▄▀▀█░
+░░░░░░░░░░░░░░░░░░░░░░░</pre></div>
 <script>
 var canvas = document.getElementById("canvas");
 canvas.width = window.innerWidth;
