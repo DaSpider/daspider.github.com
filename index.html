@@ -56,26 +56,20 @@
     justify-content: flex-end;
     align-items: flex-end;
     padding: 15px;
-    pointer-events: none;
   }
 
   .qr-overlay .qr-code {
-    pointer-events: auto;
-    display: grid;
-    grid-template-columns: repeat(23, 0.6em); /* Locks all 23 columns to identical width */
-    font-family: "Courier New", Consolas, monospace;
-    font-size: 11px;
-    line-height: 1;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+	line-height: 1; 
+	white-space: pre; /* Prevents unwanted line wrapping */
+    letter-spacing: 0;
+    font-size: 10px; 
     color: #000000;
     background-color: #ffffff;
-    padding: 6px;
+    padding: 5px; 
     margin: 0;
-  }
-
-  .qr-overlay .qr-code span {
-    display: block;
-    text-align: center;
-    overflow: hidden;
+    font-variant-ligatures: none;
+    -webkit-font-smoothing: none;
   }
 </style>
 
