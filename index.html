@@ -53,25 +53,29 @@
     inset: 0;
     z-index: 20;
     display: flex;
-    justify-content: flex-end; /* Pushes the QR code to the right edge */
-    align-items: flex-end;     /* Pins the QR code to the bottom edge */
-    padding: 15px;             /* Creates a clean gap from bottom and right edges */
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 15px;
     pointer-events: none;
   }
 
   .qr-overlay .qr-code {
     pointer-events: auto;
-    font-family: "Courier New", Consolas, Monaco, "Lucida Console", monospace;
+    display: grid;
+    grid-template-columns: repeat(23, 0.6em); /* Locks all 23 columns to identical width */
+    font-family: "Courier New", Consolas, monospace;
+    font-size: 11px;
     line-height: 1;
-    letter-spacing: 0;
-    font-size: 11px;           /* Smaller 11px font size */
     color: #000000;
     background-color: #ffffff;
-    padding: 6px;              /* Smaller white border around the QR code */
+    padding: 6px;
     margin: 0;
-    white-space: pre;
-    font-variant-ligatures: none;
-    -webkit-font-smoothing: none;
+  }
+
+  .qr-overlay .qr-code span {
+    display: block;
+    text-align: center;
+    overflow: hidden;
   }
 </style>
 
