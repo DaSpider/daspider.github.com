@@ -12,9 +12,16 @@
       overflow: hidden;
     }
 
-    canvas {
-      display: block;
-    }
+	canvas {
+	  display: block;
+	  position: fixed;
+	  top: 0;
+	  left: 0;
+	  width: 100vw;
+	  height: 100vh;
+	  z-index: -1;
+	  pointer-events: none;
+	}
 
     .overlay {
       position: fixed;
@@ -28,13 +35,12 @@
       align-items: center;
       gap: 10px;
       padding: 15px;
-      font-size: clamp(14px, 2vw, 22px);
+      font-size: clamp(16px, 3vw, 20px);
       font-family: sans-serif;
       color: white;
       pointer-events: none;
     }
 
-    /* Full black pill is clickable and responsive */
     .overlay .nav-item {
       pointer-events: auto;
       background-color: black;
@@ -46,9 +52,9 @@
     }
 
     .overlay a.nav-item:hover {
-      background-color: #1a1a1a;
       border-color: white;
-      transform: translateY(-2px);
+      background-color: MidnightBlue;
+      transform: translateY(-2px) scale(1.2);
     }
 
     /* Bottom-Right QR Overlay */
